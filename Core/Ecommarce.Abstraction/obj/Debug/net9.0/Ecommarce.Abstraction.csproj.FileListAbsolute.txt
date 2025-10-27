@@ -1,0 +1,15 @@
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\bin\Debug\net9.0\Ecommarce.Abstraction.deps.json
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\bin\Debug\net9.0\Ecommarce.Abstraction.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\bin\Debug\net9.0\Ecommarce.Abstraction.pdb
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\bin\Debug\net9.0\Shared.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\bin\Debug\net9.0\Shared.pdb
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.csproj.AssemblyReference.cache
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.AssemblyInfoInputs.cache
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.AssemblyInfo.cs
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.csproj.CoreCompileInputs.cache
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarc.B5315F64.Up2Date
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\refint\Ecommarce.Abstraction.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\Ecommarce.Abstraction.pdb
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Abstraction\obj\Debug\net9.0\ref\Ecommarce.Abstraction.dll

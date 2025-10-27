@@ -1,0 +1,17 @@
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Ecommarce.Presentation.deps.json
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Ecommarce.Presentation.dll
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Ecommarce.Presentation.pdb
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Ecommarce.Abstraction.dll
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Shared.dll
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Ecommarce.Abstraction.pdb
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\bin\Debug\net9.0\Shared.pdb
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.csproj.AssemblyReference.cache
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.AssemblyInfoInputs.cache
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.AssemblyInfo.cs
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.csproj.CoreCompileInputs.cache
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarc.64B9B38A.Up2Date
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.dll
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\refint\Ecommarce.Presentation.dll
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\Ecommarce.Presentation.pdb
+E:\backend\c#\ECommerce.Web\Infrastructre\Ecommarce.Presentation\obj\Debug\net9.0\ref\Ecommarce.Presentation.dll

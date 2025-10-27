@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Ecommarce.Domain/1.0.0": {
+        "runtime": {
+          "Ecommarce.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Ecommarce.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

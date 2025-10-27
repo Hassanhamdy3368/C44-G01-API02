@@ -1,0 +1,11 @@
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\bin\Debug\net9.0\Ecommarce.Domain.deps.json
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\bin\Debug\net9.0\Ecommarce.Domain.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\bin\Debug\net9.0\Ecommarce.Domain.pdb
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.AssemblyInfoInputs.cache
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.AssemblyInfo.cs
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.csproj.CoreCompileInputs.cache
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\refint\Ecommarce.Domain.dll
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\Ecommarce.Domain.pdb
+E:\backend\c#\ECommerce.Web\Core\Ecommarce.Domain\obj\Debug\net9.0\ref\Ecommarce.Domain.dll
