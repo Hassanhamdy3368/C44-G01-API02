@@ -18,16 +18,17 @@ namespace Ecommarce.Persistance.Seeds
         public DataSeeding(StoreDbContext context) {
             this.context = context;
         }
-        public void DataSeed()
-        {
 
-            if (context.Database.GetPendingMigrations().Any())
+        public async Task DataSeedAsync()
+        {
+            var PendingMigration = await context.Database.GetPendingMigrationsAsync();
+            if (PendingMigration.Any())
             
                 context.Database.Migrate();
 
             if (!context.ProductBrands.Any())
             {
-                var ProductBrandData = File.ReadAllText(@"..\Infrastructre\Ecommarce.Persistance\Data\brands.json");
+                var ProductBrandData = await File.ReadAllTextAsync(@"..\Infrastructre\Ecommarce.Persistance\Data\brands.json");
                 var ProductBrand = JsonSerializer.Deserialize<List<ProductBrand>>(ProductBrandData);
                 if(ProductBrand != null && ProductBrand.Any())
                 {
@@ -38,7 +39,7 @@ namespace Ecommarce.Persistance.Seeds
 
             if (!context.ProductTypes.Any())
             {
-                var ProductTypeData = File.ReadAllText(@"..\Infrastructre\Ecommarce.Persistance\Data\types.json");
+                var ProductTypeData = await File.ReadAllTextAsync(@"..\Infrastructre\Ecommarce.Persistance\Data\types.json");
                 var productType = JsonSerializer.Deserialize<List<ProductType>>(ProductTypeData);
                 if (productType != null && productType.Any())
                 {
@@ -48,7 +49,7 @@ namespace Ecommarce.Persistance.Seeds
 
             if (!context.Products.Any())
             {
-                var ProductData = File.ReadAllText(@"..\Infrastructre\Ecommarce.Persistance\Data\products.json");
+                var ProductData = await File.ReadAllTextAsync(@"..\Infrastructre\Ecommarce.Persistance\Data\products.json");
                 var product = JsonSerializer.Deserialize<List<Product>>(ProductData);
                 if (product != null && product.Any())
                 {
